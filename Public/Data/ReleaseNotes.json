@@ -1,5 +1,22 @@
 [
     {
+        "product": "launcher",
+        "version": "3.5.4",
+        "date": "4 november 2026",
+        "channel": "stable",
+        "commit": "39d8e5b148bf4848968e8b9618c576ae9a18f165",
+        "items": [
+            {
+                "kind": "fix",
+                "text": "Ontbreekt een bestand van Unlit Studio, bijvoorbeeld omdat een virusscanner het in quarantaine heeft gezet? De launcher ziet dat nu vóór het starten en biedt aan het meteen te herstellen, in plaats van de foutmelding \"CreateProcess() returned 2\"."
+            },
+            {
+                "kind": "fix",
+                "text": "Een update bij weinig vrije schijfruimte verwijdert de oude programmabestanden pas als de nieuwe volledig binnen zijn. Een onderbroken download maakt Unlit Studio niet meer onbruikbaar."
+            }
+        ]
+    },
+    {
         "product": "studio",
         "version": "2026.2.0",
         "date": "31 augustus 2026",
